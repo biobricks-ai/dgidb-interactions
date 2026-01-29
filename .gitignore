@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.dvc/config
+download/
+brick/
+check_urls.py
+check_more.py
+main.js

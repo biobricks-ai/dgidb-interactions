@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 47e1f615a2967b3905f06ba70c689037
+      size: 987
+    outs:
+    - path: download/drugs.tsv
+      hash: md5
+      md5: 6b90ee60486809381850deedd46e34bd
+      size: 8029920
+    - path: download/genes.tsv
+      hash: md5
+      md5: 1134290920d6da4b182890311c1ce3f7
+      size: 4356295
+    - path: download/interactions.tsv
+      hash: md5
+      md5: 67b4692af98b9d674bf494f5d9d8dc41
+      size: 12178745
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/interactions.tsv
+      hash: md5
+      md5: 67b4692af98b9d674bf494f5d9d8dc41
+      size: 12178745
+    - path: stages/02_build.py
+      hash: md5
+      md5: f6206ab5e97585e765988e87431d63ab
+      size: 1047
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 5b091d7bc3ab529f3339d0ad18c05039
+      size: 2132934

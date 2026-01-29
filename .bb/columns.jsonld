@@ -1,0 +1,77 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "gene_claim_name",
+      "description": "Name of the gene as claimed in the source",
+      "dataType": "string"
+    },
+    {
+      "name": "gene_concept_id",
+      "description": "Unique identifier for the gene",
+      "dataType": "string"
+    },
+    {
+      "name": "gene_name",
+      "@type": "obo:SO_0000704",
+      "description": "Normalized gene name (HUGO symbol)",
+      "dataType": "string"
+    },
+    {
+      "name": "interaction_source_db_name",
+      "description": "Source database for the interaction",
+      "dataType": "string"
+    },
+    {
+      "name": "interaction_source_db_version",
+      "description": "Version of the source database",
+      "dataType": "string"
+    },
+    {
+      "name": "interaction_type",
+      "@type": "obo:MI_0190",
+      "description": "Type of interaction (e.g., inhibitor, agonist)",
+      "dataType": "string"
+    },
+    {
+      "name": "interaction_score",
+      "description": "Score assigned to the interaction",
+      "dataType": "float"
+    },
+    {
+      "name": "drug_claim_name",
+      "description": "Name of the drug as claimed in the source",
+      "dataType": "string"
+    },
+    {
+      "name": "drug_concept_id",
+      "description": "Unique identifier for the drug",
+      "dataType": "string"
+    },
+    {
+      "name": "drug_name",
+      "@type": "cheminf:CHEMINF_000000",
+      "description": "Normalized drug name",
+      "dataType": "string"
+    },
+    {
+      "name": "approved",
+      "description": "Whether the drug is approved",
+      "dataType": "boolean"
+    },
+    {
+      "name": "immunotherapy",
+      "description": "Whether the drug is an immunotherapy",
+      "dataType": "boolean"
+    },
+    {
+      "name": "anti_neoplastic",
+      "description": "Whether the drug is anti-neoplastic",
+      "dataType": "boolean"
+    }
+  ]
+}
